@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>아침 생각 신문</title>
+  <link>https://ryoon529.github.io/kids-morning-news/</link>
+  <atom:link href="https://ryoon529.github.io/kids-morning-news/feed-g3.xml" rel="self" type="application/rss+xml"/>
+  <description>초등학생을 위한 매일 아침 뉴스예요. 사회, 경제, 과학, 교육, 생활/문화, 세계 소식을 믿을 수 있는 출처로 확인해 쉽게 들려주고, 생각해 볼 질문을 함께 던져요.</description>
+  <language>ko</language>
+  <copyright>아침 생각 신문</copyright>
+  <itunes:author>아침 생각 신문</itunes:author>
+  <itunes:owner><itunes:name>아침 생각 신문</itunes:name></itunes:owner>
+  <itunes:image href="https://ryoon529.github.io/kids-morning-news/cover-g3.jpg"/>
+  <image><url>https://ryoon529.github.io/kids-morning-news/cover-g3.jpg</url><title>아침 생각 신문</title><link>https://ryoon529.github.io/kids-morning-news/</link></image>
+  <itunes:category text="Kids &amp; Family"><itunes:category text="Education for Kids"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <item>
+   <title>12월 19일 토요일</title>
+   <description>아침 생각 신문 12월 19일 호. 3학년판에 이어 5학년판을 들려줘요. 사회, 경제, 과학, 교육, 생활/문화, 세계 소식과 생각해 볼 질문.</description>
+   <enclosure url="https://ryoon529.github.io/kids-morning-news/audio/2026-12-19-all.mp3" length="10281069" type="audio/mpeg"/>
+   <guid isPermaLink="false">kids-news-all-2026-12-19</guid>
+   <pubDate>Sat, 19 Dec 2026 06:50:00 +0900</pubDate>
+   <itunes:duration>1285</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>12월 18일 금요일</title>
+   <description>아침 생각 신문 12월 18일 호. 3학년판에 이어 5학년판을 들려줘요. 사회, 경제, 과학, 교육, 생활/문화, 세계 소식과 생각해 볼 질문.</description>
+   <enclosure url="https://ryoon529.github.io/kids-morning-news/audio/2026-12-18-all.mp3" length="9951255" type="audio/mpeg"/>
+   <guid isPermaLink="false">kids-news-all-2026-12-18</guid>
+   <pubDate>Fri, 18 Dec 2026 06:50:00 +0900</pubDate>
+   <itunes:duration>1243</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>12월 17일 목요일</title>
+   <description>아침 생각 신문 12월 17일 호. 3학년판에 이어 5학년판을 들려줘요. 사회, 경제, 과학, 교육, 생활/문화, 세계 소식과 생각해 볼 질문.</description>
+   <enclosure url="https://ryoon529.github.io/kids-morning-news/audio/2026-12-17-all.mp3" length="8997975" type="audio/mpeg"/>
+   <guid isPermaLink="false">kids-news-all-2026-12-17</guid>
+   <pubDate>Thu, 17 Dec 2026 06:50:00 +0900</pubDate>
+   <itunes:duration>1124</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+ </channel>
+</rss>
